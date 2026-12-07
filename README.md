@@ -5,6 +5,14 @@ An interactive Power BI dashboard designed to analyze corporate financial perfor
 
 This project was developed as part of an internship assignment using the Microsoft Financial Sample dataset.
 
+## Dashboard Preview
+
+### Page 1 – Corporate Financial Performance
+![Corporate Financial Performance Dashboard](dashboard_page1.png)
+
+### Page 2 – Financial Planning & Analysis
+![Financial Planning and Analysis Dashboard](dashboard_page2.png)
+
 ## Objectives
 - Analyze quarterly revenue and profit performance.
 - Evaluate discounts, Cost of Goods Sold (COGS), and gross profitability.
